@@ -1,0 +1,14 @@
+C:\Programming\new_projects\Turn_Based_combat_C#\bin\Debug\net9.0\Turn_Based_combat_C#.exe
+C:\Programming\new_projects\Turn_Based_combat_C#\bin\Debug\net9.0\Turn_Based_combat_C#.deps.json
+C:\Programming\new_projects\Turn_Based_combat_C#\bin\Debug\net9.0\Turn_Based_combat_C#.runtimeconfig.json
+C:\Programming\new_projects\Turn_Based_combat_C#\bin\Debug\net9.0\Turn_Based_combat_C#.dll
+C:\Programming\new_projects\Turn_Based_combat_C#\bin\Debug\net9.0\Turn_Based_combat_C#.pdb
+C:\Programming\new_projects\Turn_Based_combat_C#\obj\Debug\net9.0\Turn_Based_combat_C#.GeneratedMSBuildEditorConfig.editorconfig
+C:\Programming\new_projects\Turn_Based_combat_C#\obj\Debug\net9.0\Turn_Based_combat_C#.AssemblyInfoInputs.cache
+C:\Programming\new_projects\Turn_Based_combat_C#\obj\Debug\net9.0\Turn_Based_combat_C#.AssemblyInfo.cs
+C:\Programming\new_projects\Turn_Based_combat_C#\obj\Debug\net9.0\Turn_Based_combat_C#.csproj.CoreCompileInputs.cache
+C:\Programming\new_projects\Turn_Based_combat_C#\obj\Debug\net9.0\Turn_Based_combat_C#.dll
+C:\Programming\new_projects\Turn_Based_combat_C#\obj\Debug\net9.0\refint\Turn_Based_combat_C#.dll
+C:\Programming\new_projects\Turn_Based_combat_C#\obj\Debug\net9.0\Turn_Based_combat_C#.pdb
+C:\Programming\new_projects\Turn_Based_combat_C#\obj\Debug\net9.0\Turn_Based_combat_C#.genruntimeconfig.cache
+C:\Programming\new_projects\Turn_Based_combat_C#\obj\Debug\net9.0\ref\Turn_Based_combat_C#.dll
