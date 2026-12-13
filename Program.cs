@@ -1,3 +1,4 @@
+﻿Console.WriteLine("Hello, World!");
 ﻿using System;
 
 namespace TurnBased
@@ -6,8 +7,8 @@ namespace TurnBased
     {
         static void Main(string[] args)
         {
-            int playerHp = 40;
-            int enemyHp = 20;
+            int playerHealthPoint = 40;
+            int enemyHealthPoint = 20;
 
             int playerAttack = 5;
             int enemyAttack = 7;
@@ -16,50 +17,55 @@ namespace TurnBased
 
             Random random = new Random();
 
-            while (playerHp > 0 && enemyHp > 0)
+            while (playerHealthPoint > 0 && enemyHealthPoint > 0)
             {
                 // player turn
                 Console.WriteLine("-- Player turn --");
-                Console.WriteLine("Player Hp: " + playerHp);
-                Console.WriteLine("Enemy Hp: " + enemyHp);
-                Console.WriteLine("Enter 'a' to attack or 'h' to heal.");
+                Console.WriteLine("Player Hp: " + playerHealthPoint);
+                Console.WriteLine("Enemy Hp: " + enemyHealthPoint);
+                Console.WriteLine("Enter 'a' (attack) or 'h' (heal).");
 
                 string choice = Console.ReadLine();
 
+                while ((choice != "a") || (choice != "h"))
+                { 
+                    Console.WriteLine("Unknown Choice your Turn is over");
+                }
+
                 if (choice == "a")
                 {
-                    enemyHp -= playerAttack;
+                    enemyHealthPoint -= playerAttack;
                     Console.WriteLine("Player attack enemy and deals " + playerAttack + " damage!");
                 }
                 else
                 {
-                    playerHp += healAmount;
+                    playerHealthPoint += healAmount;
                     Console.WriteLine("Player restores " + healAmount + " health points!");
                 }
 
                 //Enemy turn
-                if (enemyHp > 0)
+                if (enemyHealthPoint > 0)
                 {
                     Console.WriteLine("-- Enemy Turn --");
-                    Console.WriteLine("Player Hp: " + playerHp);
-                    Console.WriteLine("Enemy Hp: " + enemyHp);
+                    Console.WriteLine("Player Hp: " + playerHealthPoint);
+                    Console.WriteLine("Enemy Hp: " + enemyHealthPoint);
 
                     int enemyChoice = random.Next(0, 2);
 
                     if (enemyChoice == 0)
                     {
-                        playerHp -= enemyAttack;
+                        playerHealthPoint -= enemyAttack;
                         Console.WriteLine("Enemy attacks and deals " + enemyAttack + " damage!");
                     }
                     else
                     {
-                        enemyHp += healAmount;
+                        enemyHealthPoint += healAmount;
                         Console.WriteLine("Enemy restores " + healAmount + " health points!");
                     }
                 }
             }
 
-            if (playerHp > 0)
+            if (playerHealthPoint > 0)
             {
                 Console.WriteLine("congratulations, you have won!");
             }
