@@ -1,4 +1,3 @@
-﻿Console.WriteLine("Hello, World!");
 ﻿using System;
 
 namespace TurnBased
@@ -20,33 +19,45 @@ namespace TurnBased
             while (playerHealthPoint > 0 && enemyHealthPoint > 0)
             {
                 // player turn
-                Console.WriteLine("-- Player turn --");
+                Console.WriteLine("\n[@@@@@@@@@@@@ Player turn @@@@@@@@@@@@]");
                 Console.WriteLine("Player Hp: " + playerHealthPoint);
                 Console.WriteLine("Enemy Hp: " + enemyHealthPoint);
-                Console.WriteLine("Enter 'a' (attack) or 'h' (heal).");
+                Console.Write("Enter 'a' (attack) or 'h' (heal): ");
 
-                string choice = Console.ReadLine();
-
-                while ((choice != "a") || (choice != "h"))
-                { 
-                    Console.WriteLine("Unknown Choice your Turn is over");
-                }
+                string? choice = Console.ReadLine();
 
                 if (choice == "a")
                 {
                     enemyHealthPoint -= playerAttack;
-                    Console.WriteLine("Player attack enemy and deals " + playerAttack + " damage!");
+                    Console.WriteLine("\nPlayer attack enemy and deals " + playerAttack + " damage!\n");
                 }
-                else
+                else if (choice == "h")
                 {
                     playerHealthPoint += healAmount;
-                    Console.WriteLine("Player restores " + healAmount + " health points!");
+                    Console.WriteLine("\nPlayer restores " + healAmount + " health points!\n");
+                }
+                else
+                { 
+                    int randChoice = random.Next(0, 2);
+
+                    if (randChoice == 0)
+                    {    
+                        enemyHealthPoint -= playerAttack;
+                        Console.WriteLine("\nPlayer attack enemy and deals " + playerAttack + " damage!\n");
+                    }
+                    else
+                    {
+                        playerHealthPoint += healAmount;
+                        Console.WriteLine("\nPlayer restores " + healAmount + " health points!\n");
+                    }
+
+                    Console.WriteLine("\nYou are not serious\n");
                 }
 
                 //Enemy turn
                 if (enemyHealthPoint > 0)
                 {
-                    Console.WriteLine("-- Enemy Turn --");
+                    Console.WriteLine("\n[@@@@@@@@@@@@ Enemy Turn @@@@@@@@@@@@]");
                     Console.WriteLine("Player Hp: " + playerHealthPoint);
                     Console.WriteLine("Enemy Hp: " + enemyHealthPoint);
 
@@ -55,23 +66,23 @@ namespace TurnBased
                     if (enemyChoice == 0)
                     {
                         playerHealthPoint -= enemyAttack;
-                        Console.WriteLine("Enemy attacks and deals " + enemyAttack + " damage!");
+                        Console.WriteLine("\nEnemy attacks and deals " + enemyAttack + " damage!\n");
                     }
                     else
                     {
                         enemyHealthPoint += healAmount;
-                        Console.WriteLine("Enemy restores " + healAmount + " health points!");
+                        Console.WriteLine("\nEnemy restores " + healAmount + " health points!\n");
                     }
                 }
             }
 
             if (playerHealthPoint > 0)
             {
-                Console.WriteLine("congratulations, you have won!");
+                Console.WriteLine("\ncongratulations, you have won!");
             }
             else
             {
-                Console.WriteLine("You Lost!");
+                Console.WriteLine("\nYou Lost!");
             }
         }
     }

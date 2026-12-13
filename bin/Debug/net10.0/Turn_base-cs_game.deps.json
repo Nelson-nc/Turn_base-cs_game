@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Turn_base-cs_game/1.0.0": {
+        "runtime": {
+          "Turn_base-cs_game.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Turn_base-cs_game/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

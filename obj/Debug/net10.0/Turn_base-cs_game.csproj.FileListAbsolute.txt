@@ -1,0 +1,15 @@
+/home/nelson/Projects/Turn_base-cs_game/bin/Debug/net10.0/Turn_base-cs_game
+/home/nelson/Projects/Turn_base-cs_game/bin/Debug/net10.0/Turn_base-cs_game.deps.json
+/home/nelson/Projects/Turn_base-cs_game/bin/Debug/net10.0/Turn_base-cs_game.runtimeconfig.json
+/home/nelson/Projects/Turn_base-cs_game/bin/Debug/net10.0/Turn_base-cs_game.dll
+/home/nelson/Projects/Turn_base-cs_game/bin/Debug/net10.0/Turn_base-cs_game.pdb
+/home/nelson/Projects/Turn_base-cs_game/obj/Debug/net10.0/Turn_base-cs_game.GeneratedMSBuildEditorConfig.editorconfig
+/home/nelson/Projects/Turn_base-cs_game/obj/Debug/net10.0/Turn_base-cs_game.AssemblyInfoInputs.cache
+/home/nelson/Projects/Turn_base-cs_game/obj/Debug/net10.0/Turn_base-cs_game.AssemblyInfo.cs
+/home/nelson/Projects/Turn_base-cs_game/obj/Debug/net10.0/Turn_base-cs_game.csproj.CoreCompileInputs.cache
+/home/nelson/Projects/Turn_base-cs_game/obj/Debug/net10.0/Turn_base-cs_game.sourcelink.json
+/home/nelson/Projects/Turn_base-cs_game/obj/Debug/net10.0/Turn_base-cs_game.dll
+/home/nelson/Projects/Turn_base-cs_game/obj/Debug/net10.0/refint/Turn_base-cs_game.dll
+/home/nelson/Projects/Turn_base-cs_game/obj/Debug/net10.0/Turn_base-cs_game.pdb
+/home/nelson/Projects/Turn_base-cs_game/obj/Debug/net10.0/Turn_base-cs_game.genruntimeconfig.cache
+/home/nelson/Projects/Turn_base-cs_game/obj/Debug/net10.0/ref/Turn_base-cs_game.dll
